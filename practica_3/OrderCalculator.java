@@ -3,8 +3,8 @@ import java.util.Scanner;
 
 public class OrderCalculator {
 
-    private static final int MAX_QUANTITY = 10_000;
-    private static final double MAX_PRICE = 5_000_000.0;
+    private static final int MAX_QUANTITY = 10000;
+    private static final double MAX_PRICE = 5000000.0;
     private static final double MAX_DISCOUNT = 30.0;
     private static final double VAT_RATE = 10.0;
 
