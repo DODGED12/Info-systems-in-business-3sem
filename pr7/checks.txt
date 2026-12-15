@@ -1,0 +1,36 @@
+PASS цена
+PASS id null
+PASS пустой id
+PASS нет имени
+PASS нулевая цена
+PASS отрицательная цена
+PASS нет сотрудника
+PASS строка
+PASS 0 штук
+PASS 101 штука
+PASS 1 штука
+PASS 100 штук
+PASS 2 + 3
+PASS пустой заказ
+PASS объединение
+PASS два кода
+PASS сумма
+PASS удаление
+PASS подтверждение
+PASS после confirm
+PASS удаление после confirm
+PASS повтор confirm
+PASS копия
+PASS защита списка
+PASS ровно 100000
+PASS выше 100000
+PASS значение порога
+PASS сравнение с порогом
+PASS подтверждение после слияния
+PASS data/2 OK:qty=2
+PASS data/3 OK:qty=3
+PASS data/4 ERROR:IAE
+PASS data/5 ERROR:IAE
+PASS data/6 OK:qty=3
+PASS data/7 ERROR:ISE
+Пройдено проверок: 35

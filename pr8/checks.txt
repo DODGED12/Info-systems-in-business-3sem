@@ -1,0 +1,33 @@
+PASS черновик
+PASS id null
+PASS пустой id
+PASS нет даты
+PASS обратные даты
+PASS согласование черновика
+PASS отклонение черновика
+PASS подача
+PASS повторная подача
+PASS завершение до согласования
+PASS короткая причина
+PASS девять символов
+PASS отклонение
+PASS причина
+PASS отмена отказа
+PASS отмена черновика
+PASS отмена подачи
+PASS согласование
+PASS нет даты завершения
+PASS раньше срока
+PASS граничная дата
+PASS дата завершения
+PASS через день
+PASS льготная отмена
+PASS фактическая дата отдельно от плановой
+PASS до завершения
+PASS data/2 OK:status=SUBMITTED
+PASS data/3 ERROR:IAE
+PASS data/4 OK:status=APPROVED
+PASS data/5 ERROR:ISE
+PASS data/6 OK:status=COMPLETED
+PASS data/7 OK:status=CANCELLED
+Пройдено проверок: 32
